@@ -264,10 +264,41 @@ Java programs covering syntax fundamentals, operators, strings, conditionals, an
 - Thread constructors, priorities and methods
 - `sleep()`, `getState()` and `Thread.currentThread()`
 
+## Chapter 14 - Exception Handling
+
+| File | Concept |
+|---|---|
+| `CWH_V80_TryCatch_block.java` | try-catch blocks |
+| `CWH_V81_ExceptionHandel.java` | Exception handling basics |
+| `CWH_V82_NestedTryCatch.java` | Nested try-catch blocks |
+| `CWH_V83_ExceptionClass.java` | Exception classes |
+| `CWH_V84_throw.java` | The `throw` keyword |
+| `CWH_V85_FinallyBlock.java` | The `finally` block |
+
+## Chapter 14 - Practice Set
+
+| File | Problem |
+|---|---|
+| `CWH_Ch14_ps_1.java` | Q1: Demonstrate syntax, logical and runtime errors |
+| `CWH_Ch14_ps_2.java` | Q2: Print one message on an `ArithmeticException` and a different one on an `IllegalArgumentException` |
+| `CWH_Ch14_ps_3.java` | Q3-Q5: Keep asking for an array index until a valid one is given, printing "Error" after more than 5 retries; then throw a custom exception when the retry limit is reached; then wrap the program in a method that throws that custom exception |
+
+*Q3, Q4 and Q5 are in one file because Q4 and Q5 modify and wrap the program from Q3.*
+
+## Concepts covered (Chapter 14)
+
+- try, catch and finally
+- Nested try-catch blocks
+- Throwing exceptions with `throw`
+- Writing a custom exception class
+- Syntax, logical and runtime errors
+- Retry loops that stop at a limit
+
+
 ## How to run
 
 javac <filename>.java
 java <ClassName>
 
 
-In progress - Chapters 1-13 complete (fundamentals through multithreading).
+In progress - Chapters 1-14 complete (fundamentals through exception handling).
