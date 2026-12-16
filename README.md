@@ -294,6 +294,39 @@ Java programs covering syntax fundamentals, operators, strings, conditionals, an
 - Syntax, logical and runtime errors
 - Retry loops that stop at a limit
 
+## Chapter 15 - Collections and Date/Time
+
+| File | Concept |
+|------|---------|
+| `CWH_V90_ArrayList.java` | `ArrayList` |
+| `CWH_V92_ArrayDeque.java` | `ArrayDeque` |
+| `CWH_V92_LinkedList.java` | `LinkedList` |
+| `CWH_V95_HashSet.java` | `HashSet` |
+| `CWH_V96_TimeAndDate.java` | Time and date basics |
+| `CWH_V97_DateClass.java` | The `Date` class |
+| `CWH_V98_CalenderClass.java` | The `Calendar` class |
+| `CWH_V99_GregorianCalender.java` | `GregorianCalendar` |
+| `CWH_V100_DateAndTimeAPI.java` | The `java.time` API |
+| `CWH_V101_DateFormatting.java` | Formatting dates and times |
+
+## Chapter 15 - Practice Set
+
+| File | Problem |
+|------|---------|
+| `CWH_ADVJ1_PS_1.java` | Q1: Store 10 student names in an `ArrayList` and print them with a for-each loop |
+| `CWH_ADVJ1_PS_2_3_4.java` | Q2-Q4: Print the time as `HH:mm:ss` using `Date`, then `Calendar`, then the `java.time` API |
+| `CWH_ADVJ1_PS_5.java` | Q5: Add duplicate elements to a `HashSet` and verify only one copy is stored |
+
+Q2, Q3 and Q4 are in one file because each repeats the same task with a different API.
+
+## Concepts covered (Chapter 15)
+
+- `ArrayList` and the for-each loop
+- `HashSet` and why a set keeps only unique elements
+- `Date`, `Calendar` and why their older methods are deprecated
+- `LocalDateTime` and `DateTimeFormatter` from `java.time`
+- Formatting time with zero padding
+
 
 ## How to run
 
