@@ -327,6 +327,28 @@ Q2, Q3 and Q4 are in one file because each repeats the same task with a differen
 - `LocalDateTime` and `DateTimeFormatter` from `java.time`
 - Formatting time with zero padding
 
+## Chapter 16 - Advanced Java
+
+| File | Concept |
+|------|---------|
+| `CWH_V108_JavaAnnotations.java` | Annotations |
+| `CWH_V109_LambdaExpression.java` | Lambda expressions |
+| `CWH_110_JavaGenerics.java` | Generics |
+| `CWH_V111_FileHandling.java` | File handling |
+
+## Chapter 16 - Practice Set
+
+| File | Problem |
+|------|---------|
+| `CWH_V112_Ch16_pracSet_Q2andQ3.java` | Q2-Q3: deprecate a method and suppress the warning |
+| `CWH_V112_Ch16_pracSet_Q4.java` | Q4: create an interface instance with a lambda |
+
+## Concepts covered (Chapter 16)
+
+- Annotations, including `@Deprecated` and `@SuppressWarnings`
+- Lambda expressions
+- Generics
+- File handling
 
 ## How to run
 
@@ -334,4 +356,4 @@ javac <filename>.java
 java <ClassName>
 
 
-In progress - Chapters 1-14 complete (fundamentals through exception handling).
+Finished- Chapters 1-16 complete (fundamentals through exception handling).
